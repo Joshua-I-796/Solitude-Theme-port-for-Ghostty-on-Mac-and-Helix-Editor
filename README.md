@@ -5,3 +5,4 @@ to add the theme drag and drop the config.ghostty file to ~/.config/ghostty/ dir
 drag and drop the helix solitude file into ~/.config/ghostty/themes/ directory inside the ghostty directory.
 
 drag and drop the solitude.toml file for helix editor theme into the ~/.config/helix/themes/ directory
+![](https://github.com/Joshua-I-796/Solitude-Theme-port-for-Ghostty-on-Mac-and-Helix-Editor/blob/main/Screenshot%202026-12-25%20at%2010.44.22.png)
