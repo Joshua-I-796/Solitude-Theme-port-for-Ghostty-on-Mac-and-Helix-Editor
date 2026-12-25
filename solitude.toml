@@ -1,29 +1,29 @@
 
 # Syntax
-"keyword" = "color5"
+"keyword" = {fg="color5",modifiers = ["bold"]}
 "keyword.control" = { fg = "color5", modifiers = ["italic"] }
-"function" = "color4"
+"function" = {fg="color4",modifiers = ["bold"] }
 "function.builtin" = "color4"
-"function.macro" = "color5"
-"type" = "color3"
+"function.macro" = {fg="color5", modifiers = ["bold"] }
+"type" = {fg="color9",modifiers = ["bold"]}
 "type.builtin" = "color5"
 "type.enum.variant" = "color6"
-"constructor" = "color4"
+"constructor" = {fg="color4",modifiers = ["bold"] }
 "constant" = "color3"
 "constant.builtin" = "color3"
 "constant.numeric" = "color3"
 "constant.character" = "color6"
-"constant.character.escape" = "color5"
+"constant.character.escape" = {fg = "color5",modifiers = ["bold"] }
 "string" = "color2"
 "string.regexp" = "color5"
 "string.special" = "color4"
-"comment" = { fg = "color8", modifiers = ["italic"] }
+"comment" = { fg = "color14", modifiers = ["italic"] }
 "variable" = "foreground"
 "variable.parameter" = { fg = "color5", modifiers = ["italic"] }
 "variable.builtin" = "color1"
 "variable.other.member" = "color4"
 "label" = "color4"
-"punctuation" = "color8"
+"punctuation" = "color14"
 "punctuation.special" = "color6"
 "operator" = "color6"
 "tag" = "color4"
@@ -64,7 +64,6 @@
 # Statusline uses an inverted band (background-color text on foreground-color
 # background) to guarantee contrast across both light and dark Omarchy themes.
 "ui.statusline" = {}
-#"ui.statusline" = { fg = "background", bg = "foreground" }
 "ui.statusline.inactive" = { fg = "background", bg = "color8" }
 "ui.statusline.normal" = { fg = "background", bg = "color4", modifiers = ["bold"] }
 "ui.statusline.insert" = { fg = "background", bg = "color2", modifiers = ["bold"] }
@@ -74,8 +73,8 @@
 "ui.window" = { fg = "color8" }
 "ui.help" = { fg = "foreground", bg = "background" }
 
-"ui.bufferline" = { fg = "color8", bg = "background" }
-"ui.bufferline.active" = { fg = "foreground", bg = "background", underline = { color = "color5", style = "line" } }
+"ui.bufferline" = { fg = "color8"}
+"ui.bufferline.active" = { fg = "foreground", bg = "background", modifiers=["bold"],underline = { color = "color5", style = "line" } }
 
 "ui.text" = "foreground"
 "ui.text.focus" = { fg = "foreground", bg = "lighter_background", modifiers = ["bold"] }
@@ -112,10 +111,11 @@
 "diagnostic.unnecessary" = { modifiers = ["dim"] }
 "diagnostic.deprecated" = { modifiers = ["crossed_out"] }
 
-error = "#e77e7d"
-warning="#e39638"
-info = "#aa807f"
-hint = "#eab1b0"
+# error = "#e77e7d"
+error={fg = "#f55c56"}
+warning={fg="#e39638"}
+info = {fg="#aa807f"}
+hint = {fg="#eab1b0"}
 
 [palette]
 background = "#101315"
@@ -133,3 +133,10 @@ color5 = "#aeaeae"
 color6 = "#707070"
 color7 = "#cacccc"
 color8 = "#4b4e55"
+color9 = "#fe4f00"
+color10= "#343d41"
+color11= "#c9c2b4"
+color12= "#5d6367"
+color13= "#9a9a9a"
+color14= "#707070"
+color15= "#a5aeb4"
